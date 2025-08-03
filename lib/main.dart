@@ -1,4 +1,10 @@
+import 'package:expense_tracker/core/res/media_res.dart';
+import 'package:expense_tracker/features/auth/presentation/pages/sign_up.dart';
+import 'package:expense_tracker/features/onboarding/presentation/pages/onboarding_page.dart';
 import 'package:expense_tracker/features/onboarding/presentation/pages/onboarding_page_1.dart';
+import 'package:expense_tracker/features/onboarding/presentation/pages/onboarding_page_2.dart';
+import 'package:expense_tracker/features/onboarding/presentation/pages/onboarding_page_3.dart';
+import 'package:expense_tracker/features/onboarding/presentation/pages/splash_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
@@ -20,10 +26,12 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       title: 'Montra',
-      theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
-      ),
-      home: OnboardingPage1(),
+      // home: OnboardingPage(
+      //   title: 'Gain total control of your money',
+      //   subtitle: 'Become your own money manager and make every cent count',
+      //   imagePath: MediaRes.onboardingPage1Image,
+      // ),
+      home: SignUp(),
     );
   }
 }

@@ -1,3 +1,5 @@
+import 'package:expense_tracker/core/Text/text.dart';
+import 'package:expense_tracker/core/colors/colors.dart';
 import 'package:expense_tracker/core/res/media_res.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/svg.dart';
@@ -8,16 +10,77 @@ class OnboardingPage1 extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: Column(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          SvgPicture.asset(
-            'D:\Code\expense_tracker\assets\images\gain_total_control.svg',
-            width: 100,
-            height: 100,
-          ),
-          Text('Hello World'),
-        ],
+      body: Padding(
+        padding: const EdgeInsets.all(16.0),
+        child: Column(
+          children: [
+            Expanded(
+              child: Center(
+                child: Column(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    SvgPicture.asset(MediaRes.onboardingPage1Image),
+                    Text(
+                      'Gain total control of your money',
+                      style: AppText.title1,
+                      textAlign: TextAlign.center,
+                    ),
+                    SizedBox(height: 17),
+                    Text(
+                      'Become your own money manager and make every cent count',
+                      style: AppText.regular2.copyWith(color: Colors.grey[700]),
+                      textAlign: TextAlign.center,
+                    ),
+                    SizedBox(height: 10),
+                  ],
+                ),
+              ),
+            ),
+            ElevatedButton(
+              onPressed: () {},
+              style: ButtonStyle(
+                backgroundColor: WidgetStateProperty.all(AppColors.violet100),
+                shape: WidgetStateProperty.all(
+                  RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(8.0),
+                  ),
+                ),
+              ),
+              child: Container(
+                width: double.infinity,
+                height: 50,
+                decoration: BoxDecoration(),
+                alignment: Alignment.center,
+                child: Text(
+                  'Sign Up',
+                  style: AppText.title3.copyWith(color: AppColors.light100),
+                ),
+              ),
+            ),
+            SizedBox(height: 10),
+            ElevatedButton(
+              onPressed: () {},
+              style: ButtonStyle(
+                backgroundColor: WidgetStateProperty.all(AppColors.violet20),
+                shape: WidgetStateProperty.all(
+                  RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(8.0),
+                  ),
+                ),
+              ),
+              child: Container(
+                width: double.infinity,
+                height: 50,
+                decoration: BoxDecoration(),
+                alignment: Alignment.center,
+                child: Text(
+                  'Login',
+                  style: AppText.title3.copyWith(color: AppColors.violet100),
+                ),
+              ),
+            ),
+          ],
+        ),
       ),
     );
   }
