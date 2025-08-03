@@ -9,11 +9,6 @@ import 'package:flutter/material.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 void main() async {
-  await Supabase.initialize(
-    url: 'https://wlvqsosspaksxvmyuwis.supabase.co',
-    anonKey:
-        '<prefer publishable key instead of anon key for mobile and desktop apps>',
-  );
   runApp(const MyApp());
 }
 
