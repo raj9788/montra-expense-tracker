@@ -1,5 +1,6 @@
 import 'package:expense_tracker/core/Text/text.dart';
 import 'package:expense_tracker/core/colors/colors.dart';
+import 'package:expense_tracker/core/common/widgets/custom_scaffold.dart';
 import 'package:expense_tracker/core/res/media_res.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/svg.dart';
@@ -9,7 +10,7 @@ class OnboardingPage2 extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
+    return CustomScaffold(
       body: Padding(
         padding: const EdgeInsets.all(16.0),
         child: Center(

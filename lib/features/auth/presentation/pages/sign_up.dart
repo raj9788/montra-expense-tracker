@@ -1,4 +1,5 @@
 import 'package:expense_tracker/core/Text/text.dart';
+import 'package:expense_tracker/core/common/widgets/custom_scaffold.dart';
 import 'package:flutter/material.dart';
 
 class SignUp extends StatefulWidget {
@@ -11,7 +12,7 @@ class SignUp extends StatefulWidget {
 class _SignUpState extends State<SignUp> {
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
+    return CustomScaffold(
       appBar: AppBar(
         title: Text('Sign Up', style: AppText.title3),
         centerTitle: true,
